@@ -1,7 +1,9 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
-    margin: 20px;
+    background-color: #f4f6fa;
+    margin: 0;
+    padding: 20px;
+    color: #26364d;
 }
 
 h1,
@@ -9,17 +11,29 @@ h2 {
     text-align: center;
 }
 
+h1 {
+    margin: 10px 0 25px;
+    color: #244b7a;
+}
+
 form {
     max-width: 500px;
     margin: 20px auto;
-    padding: 20px;
+    padding: 24px;
     background-color: white;
-    border: 1px solid #ccc;
+    border: 1px solid #dce2eb;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #1d355710;
+}
+
+form h2 {
+    margin-top: 0;
 }
 
 label {
     display: block;
     margin-top: 12px;
+    color: #3d4d63;
 }
 
 input {
@@ -27,12 +41,27 @@ input {
     padding: 8px;
     margin-top: 5px;
     box-sizing: border-box;
+    border: 1px solid #cbd3df;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: 2px solid #a9c5e8;
+    border-color: #4779b5;
 }
 
 button {
     margin-top: 15px;
     padding: 8px 14px;
+    color: white;
+    background-color: #356da5;
+    border: 0;
+    border-radius: 4px;
     cursor: pointer;
+}
+
+button:hover {
+    background-color: #285985;
 }
 
 .table-container {
@@ -44,15 +73,21 @@ table {
     margin-top: 15px;
     border-collapse: collapse;
     background-color: white;
+    box-shadow: 0 2px 8px #1d355710;
 }
 
 th,
 td {
     padding: 10px;
-    border: 1px solid #999;
+    border: 1px solid #d9e0e9;
     text-align: center;
 }
 
 th {
-    background-color: #ddd;
+    background-color: #e6edf6;
+    color: #244b7a;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafd;
 }
